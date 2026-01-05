@@ -1,0 +1,389 @@
+table ncr_ride_bookings
+	lineageTag: eaf91bed-12bf-43bb-bb16-538b7f71a5ed
+
+	measure '# Avg Rating' = AVERAGE(ncr_ride_bookings[Customer Rating])
+		lineageTag: 1fb1b65a-2a5b-45e9-b0b6-93fc1013fdab
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '# Remaining' = 5 - [# Avg Rating]
+		lineageTag: 55d4999d-9284-48ba-86a6-ecd3393f6ce1
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '# Total Booking' = DISTINCTCOUNT(ncr_ride_bookings[Booking ID])
+		formatString: 0
+		lineageTag: e7343db5-20ce-4b22-9083-8b32ffa795df
+
+	measure '#Cancellation Rate' = DIVIDE( CALCULATE(DISTINCTCOUNT(ncr_ride_bookings[Booking ID]),ncr_ride_bookings[Booking Status]="Cancelled by Customer"),DISTINCTCOUNT(ncr_ride_bookings[Booking ID]))
+		formatString: 0%;-0%;0%
+		lineageTag: 2e5cea76-dd28-450c-8ff8-efa1c938a68b
+
+	measure '# Avg Arrival time' =
+			var avgtime = AVERAGE(ncr_ride_bookings[Avg VTAT])
+			RETURN
+			FORMAT(avgtime,0) & " Mins"
+		lineageTag: a1db2fac-4193-4448-8063-129a6f2eca21
+
+	measure '# Avg Distance' = FORMAT(AVERAGE(ncr_ride_bookings[Ride Distance]),00.00) & " Km"
+		lineageTag: 49d4e283-de9a-43f4-ab75-f3c207e1e4e7
+
+	measure '# Confirmed' = CALCULATE(DISTINCTCOUNT(ncr_ride_bookings[Booking ID]),ncr_ride_bookings[Booking Status]="Completed")
+		formatString: 0
+		lineageTag: 586c42b5-b035-436e-9abe-536b4e0af2be
+
+	measure '#Completed %' = [# Confirmed]/[# Total Booking]
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 7ac4ecc2-1aed-45be-858d-e8aab4c20152
+
+	measure '# Revenue' = CALCULATE(SUM(ncr_ride_bookings[Booking Value]),ncr_ride_bookings[Booking Status]="Completed")
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: 97cfe4a9-0596-4cda-ba0e-49ced179a047
+
+	measure '# Lost revenue' = CALCULATE(SUM(ncr_ride_bookings[Booking Value]),ncr_ride_bookings[Booking Status]<>"Completed")
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: af4b7416-70ac-4815-b79a-2cbbf55b12f8
+
+	measure '# Avg Revenue per ride' = CALCULATE(AVERAGE(ncr_ride_bookings[Booking Value]),ncr_ride_bookings[Booking Status]="Completed")
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: 69cdd875-575b-4ea9-82af-9492f88ba7ec
+
+	measure '# Vehicle type generating max revenue'
+		lineageTag: 28778329-bd82-435f-a442-2b381c54b9d1
+
+	measure '# Most Travelled Destination'
+		lineageTag: b9f357d4-05b3-46bf-a77a-a65bf6066946
+
+	measure '# Rating' =
+			
+			var Rating_recd = INT([# Avg Rating])
+			var remaining_rating = 5 - Rating_recd
+			RETURN
+			REPT("★",Rating_recd) & REPT("☆",remaining_rating)
+		lineageTag: c6ebffdb-2753-4fad-82db-9bd04c223fa0
+
+	measure '# Daily Rides' = DIVIDE(COUNTROWS(ncr_ride_bookings),DISTINCTCOUNT(ncr_ride_bookings[Date]))
+		lineageTag: dc366605-7ae1-4250-9a91-9bc19f643f05
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '#Avg Rate/Km' = AVERAGE(ncr_ride_bookings[Rate /Km])
+		lineageTag: 1bda7647-dadb-4158-9fa9-0996690687e8
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: fa43330f-28bf-44e3-8c88-01f7676f566b
+		summarizeBy: none
+		sourceColumn: Date
+
+		variation Variation
+			isDefault
+			relationship: a0a25f87-b2ca-433b-b758-1b73b6a9132c
+			defaultHierarchy: LocalDateTable_5c40ca3b-7045-4964-81df-914d47f3855c.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Time
+		dataType: dateTime
+		formatString: Long Time
+		lineageTag: 77b9a387-def2-4a98-b155-2425461fe17d
+		summarizeBy: none
+		sourceColumn: Time
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column 'Booking ID'
+		dataType: string
+		lineageTag: fd23d4c2-0860-4d48-b520-a6d81818fada
+		summarizeBy: none
+		sourceColumn: Booking ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Booking Status'
+		dataType: string
+		lineageTag: dd11db39-a191-4951-972d-5e0ad44f61b6
+		summarizeBy: none
+		sourceColumn: Booking Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer ID'
+		dataType: string
+		lineageTag: cea9f7e8-ef89-426a-be01-94524ba134f0
+		summarizeBy: none
+		sourceColumn: Customer ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Vehicle Type'
+		dataType: string
+		lineageTag: e4ae6875-4cb8-4a1a-bd5c-4d25c75acf1d
+		summarizeBy: none
+		sourceColumn: Vehicle Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Pickup Location'
+		dataType: string
+		lineageTag: 0451fbca-8c2e-4734-9e8d-ca5e26674470
+		summarizeBy: none
+		sourceColumn: Pickup Location
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Drop Location'
+		dataType: string
+		lineageTag: 1d314609-2b9e-4295-9613-fd9a8a18fcc2
+		summarizeBy: none
+		sourceColumn: Drop Location
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Avg VTAT'
+		dataType: double
+		lineageTag: 8955efa1-5d57-4774-81f1-4197f415c28c
+		summarizeBy: sum
+		sourceColumn: Avg VTAT
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Avg CTAT'
+		dataType: double
+		lineageTag: f4e2f7df-94af-4e05-817f-7b04c96a5fce
+		summarizeBy: sum
+		sourceColumn: Avg CTAT
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Cancelled Rides by Customer'
+		dataType: int64
+		formatString: 0
+		lineageTag: d4607314-2b7e-4c79-9983-77e492eb8924
+		summarizeBy: sum
+		sourceColumn: Cancelled Rides by Customer
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Reason for cancelling by Customer'
+		dataType: string
+		lineageTag: d5055955-4dbd-407d-9d0e-18261589efcf
+		summarizeBy: none
+		sourceColumn: Reason for cancelling by Customer
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cancelled Rides by Driver'
+		dataType: int64
+		formatString: 0
+		lineageTag: 21c73f8a-d07c-4342-a06a-e1e5c0cad210
+		summarizeBy: sum
+		sourceColumn: Cancelled Rides by Driver
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Driver Cancellation Reason'
+		dataType: string
+		lineageTag: 677ec4db-4e5c-4d04-a4f3-6a6af3c91dcb
+		summarizeBy: none
+		sourceColumn: Driver Cancellation Reason
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Incomplete Rides'
+		dataType: int64
+		formatString: 0
+		lineageTag: bdfbaaee-fdba-4d02-a1dc-ec940fae9548
+		summarizeBy: sum
+		sourceColumn: Incomplete Rides
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Incomplete Rides Reason'
+		dataType: string
+		lineageTag: aa01347e-5e16-4be4-83a9-90d27b2cf070
+		summarizeBy: none
+		sourceColumn: Incomplete Rides Reason
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Booking Value'
+		dataType: int64
+		formatString: 0
+		lineageTag: 8817e878-b3b8-4823-abaa-d292efb21b79
+		summarizeBy: sum
+		sourceColumn: Booking Value
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Ride Distance'
+		dataType: double
+		formatString: 0
+		lineageTag: 0a834443-f0c0-4228-9786-d7cadb17170a
+		summarizeBy: sum
+		sourceColumn: Ride Distance
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Driver Ratings'
+		dataType: double
+		lineageTag: 1cddd157-c271-4ba4-8465-3a9df34625b0
+		summarizeBy: sum
+		sourceColumn: Driver Ratings
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Customer Rating'
+		dataType: double
+		lineageTag: 935734f4-48e5-4d75-8d5e-2bbc9eb52041
+		summarizeBy: sum
+		sourceColumn: Customer Rating
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Payment Method'
+		dataType: string
+		lineageTag: e2e04dbe-6c81-4829-a0bb-fd632e700e2b
+		summarizeBy: none
+		sourceColumn: Payment Method
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Day Name'
+		dataType: string
+		lineageTag: b0d1205a-398e-40ff-9cd4-4b18d325275e
+		summarizeBy: none
+		sourceColumn: Day Name
+		sortByColumn: 'Day Num'
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Day Num' = WEEKDAY(ncr_ride_bookings[Date],2)
+		formatString: 0
+		lineageTag: 0d733e36-8015-42bb-bb92-524307cc7533
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column '# Time Group' =
+			SWITCH(TRUE(),
+			HOUR(ncr_ride_bookings[Time]) >= 0 && HOUR(ncr_ride_bookings[Time])<=3 ,"1am-3am",
+			HOUR(ncr_ride_bookings[Time] )> 3 && HOUR(ncr_ride_bookings[Time])<=6 ,"3am-6am",
+			HOUR(ncr_ride_bookings[Time]) >6 && HOUR(ncr_ride_bookings[Time])<=9 , "6am-9am",
+			HOUR(ncr_ride_bookings[Time]) >9 && HOUR(ncr_ride_bookings[Time])<=12 ,"9am-12am",
+			HOUR(ncr_ride_bookings[Time]) >12 && HOUR( ncr_ride_bookings[Time])<=15,"12am-3pm",
+			HOUR(ncr_ride_bookings[Time]) >15 && HOUR(ncr_ride_bookings[Time])<=18, "3pm-6pm",
+			HOUR(ncr_ride_bookings[Time]) >18 && HOUR(ncr_ride_bookings[Time])<=21,"6pm-9pm",
+			HOUR(ncr_ride_bookings[Time]) >21 && HOUR(ncr_ride_bookings[Time])<=24,"9pm-12pm","not defined")
+		lineageTag: ad71f2ae-895e-44c3-bdcd-20f2df06ef17
+		summarizeBy: none
+		sortByColumn: '# Time numbering'
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column '# Time numbering' =
+			SWITCH(TRUE(),
+			HOUR(ncr_ride_bookings[Time]) >= 0 && HOUR(ncr_ride_bookings[Time])<=3 ,1,
+			HOUR(ncr_ride_bookings[Time] )> 3 && HOUR(ncr_ride_bookings[Time])<=6 ,2,
+			HOUR(ncr_ride_bookings[Time]) >6 && HOUR(ncr_ride_bookings[Time])<=9 , 3,
+			HOUR(ncr_ride_bookings[Time]) >9 && HOUR(ncr_ride_bookings[Time])<=12 ,4,
+			HOUR(ncr_ride_bookings[Time]) >12 && HOUR( ncr_ride_bookings[Time])<=15,5,
+			HOUR(ncr_ride_bookings[Time]) >15 && HOUR(ncr_ride_bookings[Time])<=18, 6,
+			HOUR(ncr_ride_bookings[Time]) >18 && HOUR(ncr_ride_bookings[Time])<=21,7,
+			HOUR(ncr_ride_bookings[Time]) >21 && HOUR(ncr_ride_bookings[Time])<=24,8,0)
+		formatString: 0
+		lineageTag: b9c6cfa5-a44f-4070-a6eb-c7222ca0916f
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Vehicle Arrival time group' =
+			SWITCH(TRUE(),ncr_ride_bookings[Avg VTAT]>0 && ncr_ride_bookings[Avg VTAT]<5,"0-5",
+			ncr_ride_bookings[Avg VTAT]>5 && ncr_ride_bookings[Avg VTAT]<10,"5-10",
+			ncr_ride_bookings[Avg VTAT]>10 && ncr_ride_bookings[Avg VTAT]<15,"10-15",
+			ncr_ride_bookings[Avg VTAT]>15 && ncr_ride_bookings[Avg VTAT]<20,"15-20",
+			ncr_ride_bookings[Avg VTAT]>20,">20")
+		lineageTag: 327506f7-a06a-47fe-b824-1bd047714003
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Ride Distance Group' =
+			SWITCH(TRUE(),VALUE(ncr_ride_bookings[Ride Distance])>0 && VALUE(ncr_ride_bookings[Ride Distance])<2,"0-2",
+			VALUE(ncr_ride_bookings[Ride Distance])>2 && VALUE(ncr_ride_bookings[Ride Distance])<4,"2-4",
+			VALUE(ncr_ride_bookings[Ride Distance])>4 && VALUE(ncr_ride_bookings[Ride Distance])<6,"4-6",
+			VALUE(ncr_ride_bookings[Ride Distance])>6 && VALUE(ncr_ride_bookings[Ride Distance])<8,"6-8",
+			VALUE(ncr_ride_bookings[Ride Distance])>8 && VALUE(ncr_ride_bookings[Ride Distance])<10,"8-10",
+			VALUE(ncr_ride_bookings[Ride Distance])>10 ,"More than 10","0")
+		dataType: string
+		lineageTag: 0882e95c-1510-4ba9-8202-5f34878dc123
+		summarizeBy: none
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+	column '# Ride distance ranking' = ```
+			SWITCH(TRUE(),ncr_ride_bookings[Ride Distance Group]="0-2",1,
+			ncr_ride_bookings[Ride Distance Group]="2-4",2,
+			ncr_ride_bookings[Ride Distance Group]="4-6",3,
+			ncr_ride_bookings[Ride Distance Group]="6-8",4,
+			ncr_ride_bookings[Ride Distance Group]="8-10",5,
+			ncr_ride_bookings[Ride Distance Group]=">10",6,0)
+			
+			
+			
+			
+			
+			```
+		formatString: 0
+		lineageTag: 296cb91b-3443-41d5-b9ba-127ed8884716
+		summarizeBy: sum
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Rate /Km' = ncr_ride_bookings[Booking Value]/ncr_ride_bookings[Ride Distance]
+		formatString: 0.00
+		lineageTag: f3adecc9-d481-4df9-ae10-149a7210a36d
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	partition ncr_ride_bookings = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("D:\Amit\Python Projects\Data Analysis\ncr_ride_bookings.csv"),[Delimiter=",", Columns=21, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Date", type date}, {"Time", type time}, {"Booking ID", type text}, {"Booking Status", type text}, {"Customer ID", type text}, {"Vehicle Type", type text}, {"Pickup Location", type text}, {"Drop Location", type text}, {"Avg VTAT", type number}, {"Avg CTAT", type number}, {"Cancelled Rides by Customer", Int64.Type}, {"Reason for cancelling by Customer", type text}, {"Cancelled Rides by Driver", Int64.Type}, {"Driver Cancellation Reason", type text}, {"Incomplete Rides", Int64.Type}, {"Incomplete Rides Reason", type text}, {"Booking Value", Int64.Type}, {"Ride Distance", type number}, {"Driver Ratings", type number}, {"Customer Rating", type number}, {"Payment Method", type text}}),
+				    #"Added Custom1" = Table.AddColumn(#"Changed Type", "Day Name", each Date.DayOfWeekName([Date]))
+				in
+				    #"Added Custom1"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

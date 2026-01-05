@@ -1,0 +1,51 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "4f5433877fd98062b6be",
+  "displayName": "Report",
+  "displayOption": "ActualSize",
+  "height": 950,
+  "width": 1280,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F8F8F8'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "100D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "181fbfd06e1becd5601b",
+      "target": "796bedfa95be02619448",
+      "type": "DataFilter"
+    },
+    {
+      "source": "796bedfa95be02619448",
+      "target": "181fbfd06e1becd5601b",
+      "type": "DataFilter"
+    },
+    {
+      "source": "796bedfa95be02619448",
+      "target": "02864c7fe61a23a614b2",
+      "type": "DataFilter"
+    }
+  ]
+}

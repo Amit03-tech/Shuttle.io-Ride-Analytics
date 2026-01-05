@@ -1,0 +1,20 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-IN
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["ncr_ride_bookings"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table ncr_ride_bookings
+ref table DateTableTemplate_20809a56-5d42-428b-8fe8-92af65a460e8
+ref table LocalDateTable_5c40ca3b-7045-4964-81df-914d47f3855c
+
+ref cultureInfo en-US
+

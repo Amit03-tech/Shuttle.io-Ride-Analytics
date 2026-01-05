@@ -1,0 +1,5 @@
+relationship a0a25f87-b2ca-433b-b758-1b73b6a9132c
+	joinOnDateBehavior: datePartOnly
+	fromColumn: ncr_ride_bookings.Date
+	toColumn: LocalDateTable_5c40ca3b-7045-4964-81df-914d47f3855c.Date
+

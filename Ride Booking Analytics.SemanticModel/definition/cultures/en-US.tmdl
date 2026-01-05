@@ -1,0 +1,5883 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "ncr_ride_booking": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ncr ride booking": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ncr_ride_bookings": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "booking": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "ride booking": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "ncr ride reservation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "ride reservation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "ncr ride hold": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "ncr ride option": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "ncr ride deposit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "reservation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "ride hold": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "ride option": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "ride deposit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "ncr ride appointment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.date": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "Date"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "date": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "ncr_ride_booking.date.date_hierarchy": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "VariationSource": "Date",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Date Hierarchy"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "date hierarchy": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "ncr_ride_booking.date.year": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "VariationSource": "Date",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Date Hierarchy",
+			          "HierarchyLevel": "Year"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "year": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date year": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date yr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "yr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "moment year": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "period year": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "ncr_ride_booking.date.quarter": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "VariationSource": "Date",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Date Hierarchy",
+			          "HierarchyLevel": "Quarter"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "quarter": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date quarter": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date qtr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.833
+			          }
+			        },
+			        {
+			          "qtr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.818
+			          }
+			        },
+			        {
+			          "moment quarter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "period quarter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "ncr_ride_booking.date.month": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "VariationSource": "Date",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Date Hierarchy",
+			          "HierarchyLevel": "Month"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "month": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date month": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date mth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "mth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "moment month": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "period month": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "ncr_ride_booking.date.day": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "VariationSource": "Date",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Date Hierarchy",
+			          "HierarchyLevel": "Day"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "day": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date day": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "moment day": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "period day": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "ncr_ride_booking.time": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "Time"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "time": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "duration": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "interval": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "timetable": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "ncr_ride_booking.booking_ID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "Booking ID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "booking ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "booking": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "booking identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "booking identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "booking identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "booking credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "reservation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "hold": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "option": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "deposit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "appointment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "engagement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        }
+			      ],
+			      "NameType": "Identifier"
+			    },
+			    "ncr_ride_booking.booking_status": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "Booking Status"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "booking status": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "status": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "booking category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "booking importance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "booking prestige": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "booking prominence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "importance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "prestige": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "prominence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "booking condition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "booking class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.customer_ID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "Customer ID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "customer ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "customer": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "customer identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "customer identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "customer identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "client": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "consumer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "user": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "buyer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "patron": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "purchaser": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "shopper": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.vehicle_type": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "Vehicle Type"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "vehicle type": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "type": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "vehicle category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "vehicle genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "vehicle manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "vehicle variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "vehicle brand": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "vehicle class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.pickup_location": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "Pickup Location"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "pickup location": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "location": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "pickup locality": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "pickup placement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "pickup scene": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "pickup venue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "locality": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "placement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "scene": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "venue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "pickup address": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "pickup place": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.drop_location": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "Drop Location"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "drop location": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "destination": {
+			            "LastModified": "2026-01-02T18:39:41.6843919Z"
+			          }
+			        },
+			        {
+			          "location": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "drop locality": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "drop placement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "drop scene": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "drop venue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "locality": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "placement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "scene": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "venue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "drop address": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "drop place": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.avg_VTAT": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "Avg VTAT"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "avg VTAT": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "average vtat": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.avg_CTAT": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "Avg CTAT"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "avg CTAT": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "average ctat": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.cancelled_ride_by_customer": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "Cancelled Rides by Customer"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cancelled ride by customer": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ride": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "cancelled ride by client": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "cancelled ride by consumer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "cancelled ride by user": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "cancelled ride by buyer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "cancelled ride by patron": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "cancelled ride by purchaser": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "cancelled ride by shopper": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "cancelled trip by customer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "cancelled outing by customer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "cancelled jaunt by customer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.reason_for_cancelling_by_customer": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "Reason for cancelling by Customer"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "reason for cancelling by customer": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "reason for cancelling by client": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.624
+			          }
+			        },
+			        {
+			          "reason for cancelling by consumer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.624
+			          }
+			        },
+			        {
+			          "reason for cancelling by user": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.624
+			          }
+			        },
+			        {
+			          "reason for cancelling by buyer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.624
+			          }
+			        },
+			        {
+			          "reason for cancelling by patron": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.624
+			          }
+			        },
+			        {
+			          "reason for cancelling by purchaser": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.624
+			          }
+			        },
+			        {
+			          "reason for cancelling by shopper": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.624
+			          }
+			        },
+			        {
+			          "motivation for cancelling by customer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "intention for cancelling by customer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "aim for cancelling by customer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.504
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.cancelled_ride_by_driver": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "Cancelled Rides by Driver"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cancelled ride by driver": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ride": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "cancelled trip by driver": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "cancelled outing by driver": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "cancelled jaunt by driver": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "cancelled journey by driver": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "cancelled drive by driver": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "cancelled cycle by driver": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "trip": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "outing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "jaunt": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "journey": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.driver_cancellation_reason": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "Driver Cancellation Reason"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "driver cancellation reason": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "reason": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "cancellation reason": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "driver cancellation motivation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "driver cancellation intention": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "cancellation motivation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "cancellation intention": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "driver cancellation aim": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "driver cancellation motive": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "driver cancellation cause": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "driver cancellation goal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "driver cancellation purpose": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "driver cancellation object": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.incomplete_ride": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "Incomplete Rides"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "incomplete ride": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ride": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "incomplete trip": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "incomplete outing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "incomplete jaunt": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "incomplete journey": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "incomplete drive": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "incomplete cycle": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "trip": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "outing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "jaunt": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "journey": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.incomplete_rides_reason": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "Incomplete Rides Reason"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "incomplete rides reason": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "incomplete ride reason": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "reason": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "rides reason": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "ride reason": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.7566
+			          }
+			        },
+			        {
+			          "incomplete ride motivation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "incomplete ride intention": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "ride motivation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "ride intention": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "incomplete ride aim": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "incomplete ride motive": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "incomplete ride cause": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "incomplete ride goal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "incomplete ride purpose": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "incomplete ride object": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.booking_value": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "Booking Value"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "booking value": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "value": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "booking assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "booking worth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "booking price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "booking cost": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "booking charge": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "booking rate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "worth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "cost": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.ride_distance": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "Ride Distance"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ride distance": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "distance": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "ride coldness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "ride aloofness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "ride detachment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "ride remoteness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "coldness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "aloofness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "detachment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "remoteness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "ride reserve": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "reserve": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.driver_rating": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "Driver Ratings"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "driver rating": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "rating": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "driver assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "driver evaluation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "evaluation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "driver score": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "driver grade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "driver ranking": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "driver mark": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "score": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "grade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.customer_rating": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "Customer Rating"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "customer rating": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "rating": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "client rating": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "consumer rating": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "user rating": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "buyer rating": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "patron rating": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "purchaser rating": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "shopper rating": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "customer assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "customer evaluation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.payment_method": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "Payment Method"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "payment method": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "method": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "payment technique": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "payment system": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "payment manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "payment mode": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "technique": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "system": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "mode": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "payment way": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "payment process": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.day_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "Day Name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "day name": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "day nickname": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "day title": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "day label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "day tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.day_num": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "Day Num"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "day num": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "day number": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.avg_rating": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "# Avg Rating"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# avg rating": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "no avg rating": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "num avg rating": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "number avg rating": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "# average rating": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "# avg assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "# avg evaluation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "# avg score": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "# avg grade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "# avg ranking": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "# avg mark": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.remaining": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "# Remaining"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# remaining": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "no remaining": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "num remaining": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "number remaining": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.total_booking": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "# Total Booking"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# total booking": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "no total booking": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "num total booking": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "number total booking": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "# aggregate booking": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "# overall booking": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "# total reservation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "# total hold": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "# total option": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "# total deposit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "# total appointment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "Bookings": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.time_group": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "# Time Group"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# time group": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "# time category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "# time organization": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "# time bracket": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "# time class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "# time crew": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "# time team": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "# duration group": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "# interval group": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "# moment group": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "no time group": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.time_numbering": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "# Time numbering"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# time numbering": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "# duration numbering": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "# interval numbering": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "# moment numbering": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "no time numbering": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "num time numbering": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "number time numbering": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "# period numbering": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "# timetable numbering": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.cancellation_rate": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "#Cancellation Rate"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "#cancellation rate": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "no cancellation rate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "num cancellation rate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "number cancellation rate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "#cancellation degree": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "#cancellation frequency": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "#cancellation percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "#cancellation ratio": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "#cancellation quotient": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "#cancellation amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "#cancellation proportion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.avg_arrival_time": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "# Avg Arrival time"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# avg arrival time": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "# avg arrival duration": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "# avg arrival interval": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "# avg arrival moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "# avg arrival period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "# avg arrival timetable": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "no avg arrival time": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "num avg arrival time": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "number avg arrival time": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "# average arrival time": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.avg_distance": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "# Avg Distance"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# avg distance": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "no avg distance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "num avg distance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "number avg distance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "# average distance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "# avg coldness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "# avg aloofness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "# avg detachment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "# avg remoteness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "# avg reserve": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "# avg expanse": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.confirmed": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "# Confirmed"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# confirmed": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "no confirmed": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "num confirmed": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "number confirmed": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.completed_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "#Completed %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "#completed %": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "#completed percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "#completed pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "no completed %": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "num completed %": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "number completed %": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.revenue": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "# Revenue"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# revenue": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "# income": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "# profit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "# turnover": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "# yield": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "no revenue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "num revenue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "number revenue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.lost_revenue": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "# Lost revenue"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# lost revenue": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "# lost income": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "# lost profit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "# lost turnover": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "# lost yield": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "no lost revenue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "num lost revenue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "number lost revenue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.vehicle_arrival_time_group": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "Vehicle Arrival time group"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "vehicle arrival time group": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "time group": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "arrival time group": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "vehicle arrival time category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "vehicle arrival time organization": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "arrival time category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "arrival time organization": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "time category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "time organization": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "vehicle arrival time bracket": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "vehicle arrival time class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "vehicle arrival time crew": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "vehicle arrival time team": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "Arrival Time (in Mins)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.avg_revenue_per_ride": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "# Avg Revenue per ride"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# avg revenue per ride": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "# avg income per ride": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "# avg profit per ride": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "# avg turnover per ride": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "# avg yield per ride": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "no avg revenue per ride": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "num avg revenue per ride": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "number avg revenue per ride": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "# average revenue per ride": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "Avg Revenue Per Ride": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.ride_distance_group": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "Ride Distance Group"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ride distance group": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "distance group": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "ride distance category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "ride distance organization": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "distance category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "distance organization": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "ride distance bracket": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "ride distance class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "ride distance crew": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "ride distance team": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "distance bracket": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "distance class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking.vehicle_type_generating_max_revenue": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ncr_ride_bookings",
+			          "ConceptualProperty": "# Vehicle type generating max revenue"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "# vehicle type generating max revenue": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "ncr_ride_booking_date_has_date_hierarchy": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking.date": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.date"
+			          }
+			        },
+			        "ncr_ride_booking.date.date_hierarchy": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.date.date_hierarchy"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking.date"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.date.date_hierarchy"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dates_have_date_hierarchies"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_vehicle_type_generating_max_revenue": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.vehicle_type_generating_max_revenue": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.vehicle_type_generating_max_revenue"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.vehicle_type_generating_max_revenue"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have__vehicle_type_generating_max_revenue"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_ride_distance_group": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.ride_distance_group": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.ride_distance_group"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.ride_distance_group"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have_ride_distance_groups"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_avg_revenue_per_ride": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.avg_revenue_per_ride": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.avg_revenue_per_ride"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.avg_revenue_per_ride"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have__avg_revenue_per_ride"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_vehicle_arrival_time_group": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.vehicle_arrival_time_group": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.vehicle_arrival_time_group"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.vehicle_arrival_time_group"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have_vehicle_arrival_time_groups"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_lost_revenue": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.lost_revenue": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.lost_revenue"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.lost_revenue"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have__lost_revenue"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_revenue": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.revenue": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.revenue"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.revenue"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have__revenue"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_completed_": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.completed_": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.completed_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.completed_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have_completed_"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_confirmed": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.confirmed": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.confirmed"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.confirmed"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have__confirmed"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_avg_distance": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.avg_distance": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.avg_distance"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.avg_distance"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have__avg_distance"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_avg_arrival_time": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.avg_arrival_time": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.avg_arrival_time"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.avg_arrival_time"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have__avg_arrival_time"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_cancellation_rate": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.cancellation_rate": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.cancellation_rate"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.cancellation_rate"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have_cancellation_rate"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_time_numbering": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.time_numbering": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.time_numbering"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.time_numbering"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have__time_numbering"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_time_group": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.time_group": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.time_group"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.time_group"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have__time_groups"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_total_booking": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.total_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.total_booking"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.total_booking"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have__total_booking"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_remaining": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.remaining": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.remaining"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.remaining"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have__remaining"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_avg_rating": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.avg_rating": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.avg_rating"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.avg_rating"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have__avg_rating"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_day_num": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.day_num": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.day_num"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.day_num"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have_day_nums"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_day_name": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.day_name": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.day_name"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.day_name"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have_day_names"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_payment_method": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.payment_method": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.payment_method"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.payment_method"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have_payment_methods"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_customer_rating": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.customer_rating": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.customer_rating"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.customer_rating"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have_customer_rating"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_driver_rating": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.driver_rating": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.driver_rating"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.driver_rating"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have_driver_rating"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_ride_distance": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.ride_distance": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.ride_distance"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.ride_distance"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have_ride_distances"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_booking_value": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.booking_value": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.booking_value"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.booking_value"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have_booking_values"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_incomplete_rides_reason": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.incomplete_rides_reason": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.incomplete_rides_reason"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.incomplete_rides_reason"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have_incomplete_rides_reasons"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_incomplete_ride": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.incomplete_ride": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.incomplete_ride"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.incomplete_ride"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have_incomplete_rides"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_driver_cancellation_reason": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.driver_cancellation_reason": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.driver_cancellation_reason"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.driver_cancellation_reason"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have_driver_cancellation_reasons"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_cancelled_ride_by_driver": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.cancelled_ride_by_driver": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.cancelled_ride_by_driver"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.cancelled_ride_by_driver"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have_cancelled_ride_by_driver"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_reason_for_cancelling_by_customer": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.reason_for_cancelling_by_customer": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.reason_for_cancelling_by_customer"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.reason_for_cancelling_by_customer"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have_reason_for_cancelling_by_customer"
+			        },
+			        {
+			          "Verb": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Verbs": [
+			              {
+			                "reason": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "PrepositionalPhrases": [
+			              {
+			                "Prepositions": [
+			                  {
+			                    "for": {
+			                      "State": "Generated"
+			                    }
+			                  }
+			                ],
+			                "Object": {
+			                  "Role": "ncr_ride_booking.reason_for_cancelling_by_customer"
+			                }
+			              }
+			            ]
+			          },
+			          "State": "Generated",
+			          "Weight": 0.95,
+			          "ID": "ncr_ride_booking_reason_for_reason_for_cancelling_by_customer"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_cancelled_ride_by_customer": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.cancelled_ride_by_customer": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.cancelled_ride_by_customer"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.cancelled_ride_by_customer"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have_cancelled_ride_by_customer"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_avg_CTAT": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.avg_CTAT": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.avg_CTAT"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.avg_CTAT"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have_avg_CTATs"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_avg_VTAT": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.avg_VTAT": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.avg_VTAT"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.avg_VTAT"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have_avg_VTATs"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_drop_location": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.drop_location": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.drop_location"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.drop_location"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have_drop_locations"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_pickup_location": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.pickup_location": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.pickup_location"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.pickup_location"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have_pickup_locations"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_vehicle_type": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.vehicle_type": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.vehicle_type"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.vehicle_type"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have_vehicle_types"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_customer_ID": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.customer_ID": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.customer_ID"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.customer_ID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have_customer_ID"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_booking_status": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.booking_status": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.booking_status"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.booking_status"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have_booking_statuses"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_booking_ID": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.booking_ID": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.booking_ID"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.booking_ID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have_booking_ID"
+			        },
+			        {
+			          "Name": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Name": {
+			              "Role": "ncr_ride_booking.booking_ID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "booking_ID_are_names_IDs_of_ncr_ride_booking"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_drop_location_is_major": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "Roles": {
+			        "ncr_ride_booking.drop_location": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.drop_location"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking.drop_location"
+			            },
+			            "Adjectives": [
+			              {
+			                "major": {
+			                  "LastModified": "2026-01-02T18:43:31.2491204Z"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "ncr_ride_booking.drop_location"
+			            }
+			          },
+			          "ID": "drop_location_indicates_how_major_drop_locations_are"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_time": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.time": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.time"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.time"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have_times"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_has_date": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.date": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.date"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_have_dates"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_in_drop_location": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.drop_location": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.drop_location"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "ncr_ride_booking.drop_location"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "ncr_ride_booking.drop_location"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_are_in_drop_locations"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_in_pickup_location": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking"
+			          }
+			        },
+			        "ncr_ride_booking.pickup_location": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.pickup_location"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "ncr_ride_booking.pickup_location"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "ncr_ride_booking.pickup_location"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ncr_ride_booking_are_in_pickup_locations"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_date_date_hierarchy_has_ncr_ride_booking_date_year": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking.date.date_hierarchy": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.date.date_hierarchy"
+			          }
+			        },
+			        "ncr_ride_booking.date.year": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.date.year"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking.date.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.date.year"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "date_hierarchies_have_years"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_date_date_hierarchy_has_ncr_ride_booking_date_quarter": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking.date.date_hierarchy": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.date.date_hierarchy"
+			          }
+			        },
+			        "ncr_ride_booking.date.quarter": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.date.quarter"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking.date.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.date.quarter"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "date_hierarchies_have_quarters"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_date_date_hierarchy_has_ncr_ride_booking_date_month": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking.date.date_hierarchy": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.date.date_hierarchy"
+			          }
+			        },
+			        "ncr_ride_booking.date.month": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.date.month"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking.date.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.date.month"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "date_hierarchies_have_months"
+			        }
+			      ]
+			    },
+			    "ncr_ride_booking_date_date_hierarchy_has_ncr_ride_booking_date_day": {
+			      "Binding": {
+			        "ConceptualEntity": "ncr_ride_bookings"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ncr_ride_booking.date.date_hierarchy": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.date.date_hierarchy"
+			          }
+			        },
+			        "ncr_ride_booking.date.day": {
+			          "Target": {
+			            "Entity": "ncr_ride_booking.date.day"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ncr_ride_booking.date.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "ncr_ride_booking.date.day"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "date_hierarchies_have_days"
+			        }
+			      ]
+			    }
+			  },
+			  "Examples": [
+			    {
+			      "most used vehicle type": {}
+			    }
+			  ],
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+
